@@ -11,10 +11,7 @@ Three sketches for driving 5 LEDs (via 1kΩ resistors) on an Arduino Uno — seq
 brightness_led.png
 <img width="3000" height="2775" alt="manual_led" src="https://github.com/user-attachments/assets/63a122ed-044e-49d5-9032-5f54cc769374" />
 manual_led.png
-
-
-
-
+<br>
 | LED # | Digital Pin | PWM Pin |
 |-------|-------------|---------|
 | 1     | 2           | 3       |
